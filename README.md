@@ -1,32 +1,15 @@
-# <a href="https://www.linkedin.com/in/kewan-green-jr-433a87306/">Kewan Green Jr</a>'s IT and Cybersecurity Project Portfolio 🔐
+<a href="https://www.linkedin.com/in/kewan-green-jr-433a87306/">Kewan Green Jr</a>'s IT and Cybersecurity Project Portfolio 🔐
 
-I'm passionate about cybersecurity and love tackling complex challenges through hands-on projects. From vulnerability management to threat detection, these projects allow me to dive deep into the ever-evolving landscape of cybersecurity. Please feel free to check them out and see the work I’ve put into enhancing security operations and processes!
+Finance student at Cal State Long Beach working at the intersection of cybersecurity, risk, and finance. I've built detections in Splunk, supported CMMC and NIST 800-171 compliance work, and researched how cybersecurity education can reduce financial fraud. Below are hands-on projects from my internships, coursework, and training. Feel free to look around!
 
+🛡️ Security Operations and Threat Intelligence
+Akira Ransomware Threat Intelligence Briefing: Threat briefing for a healthcare MSSP client, with MITRE ATT&CK mapping and custom Splunk detections (ECA Cohort 2 Capstone)
+Threat Hunting Scenario (Tor Browser Usage): Hunting for unauthorized Tor Browser use with Microsoft Defender for Endpoint and KQL
+⚠️ Vulnerability Management
+Vulnerability Management Program Implementation: Building a vulnerability management program with Tenable.io scanning, policy, and remediation
+📚 Research
+Strengthening Digital Defense: Cybersecurity Education and Financial Fraud: CSULB Honors thesis on how cybersecurity education can reduce financial fraud, using FBI IC3 data and research on the human factor
+<!-- Uncomment once the EnCase project is uploaded: ## 🔎 Digital Forensics - **[EnCase Malware Investigation](https://github.com/kewan-11/REPO-NAME-HERE)**: Traced a WannaCry ransomware infection to a disguised USB executable using LNK files, Prefetch, USB records, and Windows event logs -->
+🧰 Tools and Platforms
 
-## ⚠️ Vulnerability Management Projects
-
-- **[Vulnerability Management Program Implementation](https://github.com/kewan-11/Vulnerability-Management-Program/tree/main)**
-- **[Programmatic Vulnerability Remediations (PowerShell and BASH)](https://github.com/joshcybertest/programmatic-vulnerability-remediations)**
-
-## 🚨 Threat Hunting and Security Operations
-
-- **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/kewan-11/Threat-Hunting-Scenario-Tor)**
-
-<hr/>
-
-## 🤳 Connect With Me
-
-[<img align="left" alt="___________ | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt="___________ | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="___________ | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="___________ | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
-
-[twitter]: https://twitter.com/___________
-[youtube]: https://www.youtube.com/c/___________
-[instagram]: https://www.instagram.com/___________
-[linkedin]: http://www.linkedin.com/in/kewan-green-jr-433a87306
-
-<!--
-<img width="35" alt="image" src="https://github.com/user-attachments/assets/2f41c7cd-5ea8-4475-b451-a37161b6c3fb"> 
-<img width="35" alt="image" src="https://github.com/user-attachments/assets/77649969-9910-4994-8b96-74a116cfb2a8">
--->
+Splunk ES (SPL) · Microsoft Sentinel (KQL) · Defender for Endpoint · SentinelOne · Tenable.io · Azure · EnCase · MITRE ATT&CK · Power BI · Python · ServiceNow · Jira
